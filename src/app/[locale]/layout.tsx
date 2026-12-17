@@ -4,6 +4,7 @@ import { hasLocale } from 'next-intl';
 import { Geist, Geist_Mono } from 'next/font/google';
 import { routing } from '@/i18n/routing';
 import '../globals.css';
+import { LayoutProviders } from '@/components/providers/LayoutProviders';
 
 const geistSans = Geist({
   variable: '--font-geist-sans',
@@ -32,7 +33,9 @@ export default async function LocaleLayout({ children, params }: LocaleLayoutPro
 
   return (
     <html lang={locale} className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}>
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        <LayoutProviders>{children}</LayoutProviders>
+      </body>
     </html>
   );
 }
