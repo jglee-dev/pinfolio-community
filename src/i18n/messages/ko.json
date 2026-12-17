@@ -3,6 +3,21 @@
     "brandName": "핀폴리오",
     "createTrip": "여행 만들기"
   },
+  "Header": {
+    "about": "About",
+    "feed": "피드",
+    "explore": "탐색",
+    "signIn": "로그인",
+    "openMenu": "메뉴 열기",
+    "closeMenu": "메뉴 닫기"
+  },
+  "Footer": {
+    "copyright": "© Pinfolio. All rights reserved.",
+    "about": "About",
+    "feed": "피드",
+    "terms": "이용약관",
+    "privacy": "개인정보처리방침"
+  },
   "Feed": {
     "title": "여행 피드",
     "subtitle": "다른 여행자의 핀과 코스를 둘러보세요"

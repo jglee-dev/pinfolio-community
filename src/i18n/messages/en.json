@@ -3,6 +3,21 @@
     "brandName": "Pinfolio",
     "createTrip": "Create Trip"
   },
+  "Header": {
+    "about": "About",
+    "feed": "Feed",
+    "explore": "Explore",
+    "signIn": "Sign In",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "Footer": {
+    "copyright": "© Pinfolio. All rights reserved.",
+    "about": "About",
+    "feed": "Feed",
+    "terms": "Terms",
+    "privacy": "Privacy"
+  },
   "Feed": {
     "title": "Travel Feed",
     "subtitle": "Explore pins and itineraries shared by travelers"
