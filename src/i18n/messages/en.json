@@ -3,6 +3,12 @@
     "brandName": "Pinfolio",
     "createTrip": "Create Trip"
   },
+  "Metadata": {
+    "titleDefault": "Pinfolio — Pin Your Journey, Turn Trips into a Portfolio",
+    "titleTemplate": "%s | Pinfolio",
+    "description": "Build travel itineraries by pinning moments directly on the map and explore routes shared by fellow travelers.",
+    "ogSiteName": "Pinfolio"
+  },
   "Header": {
     "about": "About",
     "feed": "Feed",
@@ -17,6 +23,45 @@
     "feed": "Feed",
     "terms": "Terms",
     "privacy": "Privacy"
+  },
+  "Landing": {
+    "badge": "A new way to record trips, Pinfolio",
+    "heroTitleLine1": "Pin your journey,",
+    "heroTitleLine2": "turn trips into a portfolio",
+    "heroDescriptionLine1": "Build travel itineraries by pinning moments directly on the map.",
+    "heroDescriptionLine2": "Discover real schedules and tips shared by fellow travelers.",
+    "primaryCta": "Explore App & Stores",
+    "secondaryCta": "Sign In to Start",
+    "stats": {
+      "pins": "128k+ Pins",
+      "courses": "45k+ Shared Routes",
+      "travelers": "82k+ Travelers"
+    },
+    "preview": {
+      "tripTitle": "Autumn Loop in Gyeongju · 3D2N",
+      "day1": "Day 1: Cheomseongdae",
+      "day2": "Day 2: Daereungwon",
+      "day3": "Day 3: Bulguksa",
+      "floatingCourseTitle": "West Jeju Cafe & Oreum Route",
+      "floatingCourseMeta": "5 points · 4.9",
+      "trendingBadge": "Top 10 Routes This Week"
+    },
+    "highlightsTitle": "How Pinfolio shapes your travel log",
+    "highlightsSubtitle": "Capture on mobile, share and grow your travel story with the community",
+    "highlights": {
+      "pin": {
+        "title": "Map Pin Journaling",
+        "description": "Pin places with notes and photos to keep a clear trail of every stop along your trip."
+      },
+      "route": {
+        "title": "Day-by-Day Itineraries",
+        "description": "Organize spots into day-by-day routes that read like a clean travel portfolio."
+      },
+      "community": {
+        "title": "Social Features After Sign-In",
+        "description": "Sign in to browse routes, save favorites, and unlock social community menus."
+      }
+    }
   },
   "Feed": {
     "title": "Travel Feed",

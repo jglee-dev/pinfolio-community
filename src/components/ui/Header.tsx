@@ -4,6 +4,7 @@ import { useState } from 'react';
 import { useTranslations } from 'next-intl';
 import { Menu, X } from 'lucide-react';
 import { Link, usePathname } from '@/i18n/navigation';
+import { SERVICE_NAME } from '@/const/common';
 import LocaleSwitch from './LocaleSwitch';
 
 const NAV_ITEMS = [{ key: 'about', href: '/about' }] as const;
@@ -24,7 +25,7 @@ export default function Header() {
             onClick={() => setMobileOpen(false)}
           >
             {/* <BrandMark /> */}
-            <span>Pinfolio</span>
+            <span>{SERVICE_NAME}</span>
           </Link>
 
           <nav className="hidden items-center gap-6 md:flex" aria-label="Main navigation">

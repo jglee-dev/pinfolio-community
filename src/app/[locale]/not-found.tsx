@@ -2,7 +2,7 @@ import { getTranslations } from 'next-intl/server';
 import { Plus } from 'lucide-react';
 import { buttonClass } from '@/components/ui/Button';
 import { Link } from '@/i18n/navigation';
-import GlobePinIllustration from './_components/GlobePinIllustration';
+import GlobePinIllustration from '@/components/illustrations/GlobePin';
 
 const QUICK_LINKS = [
   { key: 'recommended', href: '/explore?tab=recommended' },

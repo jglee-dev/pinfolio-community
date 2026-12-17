@@ -3,6 +3,12 @@
     "brandName": "핀폴리오",
     "createTrip": "여행 만들기"
   },
+  "Metadata": {
+    "titleDefault": "Pinfolio — 나만의 여정을 핀하고 여행을 한 권의 포트폴리오로",
+    "titleTemplate": "%s | Pinfolio",
+    "description": "지도를 그리듯 핀을 꽂아 기록하는 여행 코스. 다른 여행자들의 일정과 팁을 한눈에 둘러보세요.",
+    "ogSiteName": "Pinfolio"
+  },
   "Header": {
     "about": "About",
     "feed": "피드",
@@ -17,6 +23,45 @@
     "feed": "피드",
     "terms": "이용약관",
     "privacy": "개인정보처리방침"
+  },
+  "Landing": {
+    "badge": "새로운 여행의 기록, 핀폴리오",
+    "heroTitleLine1": "나만의 여정을 핀하고",
+    "heroTitleLine2": "여행을 한 권의 포트폴리오로",
+    "heroDescriptionLine1": "지도를 그리듯 핀을 꽂아 기록하는 여행 코스.",
+    "heroDescriptionLine2": "다른 여행자들의 생생한 일정과 팁을 한눈에 둘러보세요.",
+    "primaryCta": "앱 소개 및 다운로드",
+    "secondaryCta": "로그인하고 시작하기",
+    "stats": {
+      "pins": "누적 핀 128k+",
+      "courses": "공유된 코스 45k+",
+      "travelers": "여행자 82k+"
+    },
+    "preview": {
+      "tripTitle": "경주 가을 한 바퀴 · 2박 3일",
+      "day1": "Day 1: 첨성대",
+      "day2": "Day 2: 대릉원",
+      "day3": "Day 3: 불국사",
+      "floatingCourseTitle": "제주 서부 감성 카페 & 오름 코스",
+      "floatingCourseMeta": "5 points · 4.9",
+      "trendingBadge": "이번 주 인기 코스 Top 10"
+    },
+    "highlightsTitle": "Pinfolio가 만드는 여행 기록 방식",
+    "highlightsSubtitle": "모바일에서 기록하고, 커뮤니티와 함께 완성하는 여행 여정",
+    "highlights": {
+      "pin": {
+        "title": "지도 위 핀 기록",
+        "description": "방문한 장소마다 위치와 메모, 사진을 핀으로 꽂아 여행 동선을 깔끔하게 남깁니다."
+      },
+      "route": {
+        "title": "일자별 코스 구성",
+        "description": "흩어진 장소를 일자별 코스로 엮어 한눈에 돌아보는 나만의 여행 포트폴리오를 만듭니다."
+      },
+      "community": {
+        "title": "로그인 후 소셜 확장",
+        "description": "로그인하면 다른 여행자의 코스를 둘러보고, 저장하고, 나만의 소셜 기록을 이어갈 수 있습니다."
+      }
+    }
   },
   "Feed": {
     "title": "여행 피드",
