@@ -1,0 +1,10 @@
+{
+  "Common": {
+    "brandName": "Pinfolio",
+    "createTrip": "여행 만들기"
+  },
+  "Feed": {
+    "title": "여행 피드",
+    "subtitle": "다른 여행자의 핀과 코스를 둘러보세요"
+  }
+}

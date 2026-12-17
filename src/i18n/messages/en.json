@@ -1,0 +1,10 @@
+{
+  "Common": {
+    "brandName": "Pinfolio",
+    "createTrip": "Create Trip"
+  },
+  "Feed": {
+    "title": "Travel Feed",
+    "subtitle": "Explore pins and itineraries shared by travelers"
+  }
+}
