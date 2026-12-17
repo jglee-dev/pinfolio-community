@@ -6,5 +6,19 @@
   "Feed": {
     "title": "여행 피드",
     "subtitle": "다른 여행자의 핀과 코스를 둘러보세요"
+  },
+  "NotFound": {
+    "badge": "404 ERROR",
+    "title": "길을 잃으셨나요?",
+    "subtitle": "Page Not Found",
+    "descriptionLine1": "찾으시는 여행 기록이나 페이지가 존재하지 않거나 이동되었습니다.",
+    "descriptionLine2": "다른 여행자의 핀과 코스를 둘러보며 새로운 여정을 찾아보세요.",
+    "backToFeed": "여행 피드로 돌아가기",
+    "goHome": "홈으로 이동",
+    "tags": {
+      "recommended": "추천 여행지",
+      "popular": "인기 핀 코스",
+      "realtime": "실시간 피드"
+    }
   }
 }

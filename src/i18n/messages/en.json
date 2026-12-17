@@ -6,5 +6,19 @@
   "Feed": {
     "title": "Travel Feed",
     "subtitle": "Explore pins and itineraries shared by travelers"
+  },
+  "NotFound": {
+    "badge": "404 ERROR",
+    "title": "Lost your way?",
+    "subtitle": "Page Not Found",
+    "descriptionLine1": "The trip record or page you are looking for doesn't exist or has moved.",
+    "descriptionLine2": "Explore other travelers' pins and routes to discover a new journey.",
+    "backToFeed": "Back to Travel Feed",
+    "goHome": "Go Home",
+    "tags": {
+      "recommended": "Recommended",
+      "popular": "Popular Routes",
+      "realtime": "Live Feed"
+    }
   }
 }
