@@ -1,20 +1,9 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { hasLocale } from 'next-intl';
-import { Geist, Geist_Mono } from 'next/font/google';
 import { routing } from '@/i18n/routing';
 import '../globals.css';
 import { LayoutProviders } from '@/components/providers/LayoutProviders';
-
-const geistSans = Geist({
-  variable: '--font-geist-sans',
-  subsets: ['latin'],
-});
-
-const geistMono = Geist_Mono({
-  variable: '--font-geist-mono',
-  subsets: ['latin'],
-});
 
 type LocaleLayoutProps = {
   children: React.ReactNode;
@@ -32,8 +21,8 @@ export default async function LocaleLayout({ children, params }: LocaleLayoutPro
   if (!hasLocale(routing.locales, locale)) notFound();
 
   return (
-    <html lang={locale} className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}>
-      <body className="min-h-full flex flex-col">
+    <html lang={locale} className="h-full antialiased">
+      <body className="min-h-full flex flex-col bg-bg-canvas text-text-primary">
         <LayoutProviders>{children}</LayoutProviders>
       </body>
     </html>

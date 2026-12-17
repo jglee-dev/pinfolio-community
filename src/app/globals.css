@@ -1,13 +1,42 @@
-@import "tailwindcss";
+@import 'tailwindcss';
 
 @theme {
-  --color-brand-primary: #1e6f5c;
-  --color-brand-accent: #e85d4a;
-  --color-surface-mint: #ddf7ee;
-  --color-globe-ocean: #0b3942;
-  --color-bg-canvas: #f7faf9;
-  --color-bg-card: #ffffff;
-  --color-text-primary: #132220;
-  --color-text-muted: #647471;
-  --color-border-subtle: #dce7e4;
+  /* =========================================
+   * 1. Colors
+   * 값의 기준: pinfolio/apps/mobile/src/ui/tokens.css (괄호 안이 앱 토큰 이름)
+   * 앱 토큰이 바뀌면 여기도 손으로 맞춘다.
+   * ========================================= */
+  --color-brand-primary: #0f766e; /* --action: 흰 글자가 올라가는 버튼 */
+  --color-brand-primary-hover: color-mix(in srgb, var(--color-brand-primary) 88%, black);
+  --color-brand-secondary: #0d9488; /* --brand: 로고·강조. 흰 글자 대비 3.74:1이라 버튼 배경으로 쓰지 않는다 */
+  --color-brand-mint-surface: #ccfbf1; /* --selected */
+  --color-accent-coral: #ff785a; /* --accent: 방문 핀 */
+
+  --color-bg-canvas: #f6f8fa; /* --surface */
+  --color-bg-surface: #ffffff; /* --paper */
+
+  --color-text-primary: #172b35; /* --ink */
+  --color-text-muted: #586c80; /* --muted */
+  --color-text-inverse: #ffffff; /* --on-action */
+
+  --color-border-subtle: #dce6e9; /* --line */
+  --color-border-strong: #778a94; /* --control */
+
+  --color-status-error: #932924; /* --error */
+  --color-status-error-bg: #ffebe7; /* --error-bg */
+
+  /* =========================================
+   * 2. Typography
+   * ========================================= */
+  --font-sans: system-ui, -apple-system, sans-serif; /* 앱과 같은 기기 기본 글꼴 */
+
+  /* =========================================
+   * 3. Radii & Elevation (Shadows)
+   * ========================================= */
+  --radius-card: 1.25rem; /* 20px, --card-radius */
+  --radius-panel: 0.75rem; /* 12px, --radius */
+  --radius-photo: 1rem; /* 16px, --photo-radius */
+
+  --shadow-card: 0 18px 50px -24px rgba(17, 62, 56, 0.18);
+  --shadow-floating: 0 10px 30px -12px rgba(17, 62, 56, 0.14);
 }

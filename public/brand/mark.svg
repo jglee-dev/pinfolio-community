@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Pinfolio">
+  <path fill="#0D9488" d="M32 2C18 2 7 12.6 7 26.4 7 42 24 56 30 61a3 3 0 0 0 4 0C40 56 57 42 57 26.4 57 12.6 46 2 32 2Z"/>
+  <circle cx="32" cy="26" r="17" fill="#fff"/>
+  <circle cx="38" cy="20" r="5" fill="#FF785A"/>
+  <path fill="#0D9488" d="M14 36 26 20Q27 19 28 20L37 32 42 27Q43 26 44 27L51 36 33 49Z"/>
+</svg>
