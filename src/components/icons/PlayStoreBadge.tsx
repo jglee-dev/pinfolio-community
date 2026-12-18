@@ -1,4 +1,4 @@
-export default function PlayStoreBadge() {
+export default function PlayStoreBadgeIcon() {
   return (
     <svg viewBox="0 0 24 24" className="h-6 w-6 shrink-0" aria-hidden="true">
       <path d="M3.6 2.3a1.5 1.5 0 0 0-.6 1.2v17c0 .5.2.9.6 1.2l9.7-9.7-9.7-9.7Z" fill="#00D2FF" />

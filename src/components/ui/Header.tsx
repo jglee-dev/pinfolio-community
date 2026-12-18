@@ -5,6 +5,7 @@ import { useTranslations } from 'next-intl';
 import { Menu, X } from 'lucide-react';
 import { Link, usePathname } from '@/i18n/navigation';
 import { SERVICE_NAME } from '@/const/common';
+import { buttonClass } from './Button';
 import LocaleSwitch from './LocaleSwitch';
 
 const NAV_ITEMS = [{ key: 'about', href: '/about' }] as const;
@@ -33,7 +34,7 @@ export default function Header() {
               <Link
                 key={key}
                 href={href}
-                className={`text-sm font-medium transition ${pathname === href ? 'text-brand-primary font-semibold' : 'text-text-secondary hover:text-brand-primary'}`}
+                className={`text-sm font-medium transition ${pathname === href ? 'text-brand-primary font-semibold' : 'text-text-primary hover:text-brand-primary'}`}
               >
                 {t(key)}
               </Link>
@@ -45,16 +46,13 @@ export default function Header() {
         <div className="flex items-center gap-2.5 sm:gap-3">
           <LocaleSwitch />
 
-          <Link
-            href="/login"
-            className="hidden h-9 items-center justify-center rounded-button border border-border-strong bg-bg-surface px-4 text-sm font-semibold text-text-secondary transition hover:border-border-focus hover:text-brand-primary sm:inline-flex"
-          >
+          <Link href="/login" className={buttonClass('secondary', 'max-sm:hidden')}>
             {t('signIn')}
           </Link>
 
           <button
             type="button"
-            className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-border-subtle text-text-secondary transition hover:bg-bg-surface-muted md:hidden"
+            className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-border-subtle text-text-primary transition hover:bg-bg-canvas md:hidden"
             onClick={() => setMobileOpen((prev) => !prev)}
             aria-label={mobileOpen ? t('closeMenu') : t('openMenu')}
             aria-expanded={mobileOpen}
@@ -72,16 +70,12 @@ export default function Header() {
               <Link
                 key={key}
                 href={href}
-                className="rounded-lg px-2 py-1.5 text-sm font-medium text-text-secondary transition hover:bg-bg-surface-muted hover:text-brand-primary"
+                className="rounded-lg px-2 py-1.5 text-sm font-medium text-text-primary transition hover:bg-bg-canvas hover:text-brand-primary"
               >
                 {t(key)}
               </Link>
             ))}
-            <Link
-              href="/login"
-              className="mt-1 inline-flex h-10 w-full items-center justify-center rounded-button bg-brand-primary text-sm font-semibold text-text-inverse transition hover:bg-brand-primary-hover"
-              onClick={() => setMobileOpen(false)}
-            >
+            <Link href="/login" className={buttonClass('primary', 'mt-1 w-full')} onClick={() => setMobileOpen(false)}>
               {t('signIn')}
             </Link>
           </nav>

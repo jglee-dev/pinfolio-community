@@ -10,7 +10,7 @@ export default async function HeroSection() {
     <section className="mx-auto max-w-6xl px-4 pt-10 pb-12 sm:px-6 sm:pt-16 sm:pb-16">
       <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-8">
         <div className="lg:col-span-7">
-          <span className="inline-flex items-center rounded-chip bg-accent-coral-soft px-3 py-1 text-[11px] font-bold tracking-wider text-accent-coral-text uppercase">
+          <span className="inline-flex items-center rounded-full bg-brand-mint-surface px-3 py-1 text-[11px] font-bold tracking-wider text-brand-primary uppercase">
             {t('badge')}
           </span>
 

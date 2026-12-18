@@ -11,7 +11,7 @@ type SwitchButtonProps = {
   onClick: (locale: Locale) => void;
 };
 function SwitchButton({ locale, active, onClick }: SwitchButtonProps) {
-  const buttonClass = `rounded-chip px-2.5 py-1 uppercase transition ${active ? 'bg-brand-mint-surface text-brand-primary font-semibold' : 'text-text-muted hover:text-text-primary'}`;
+  const buttonClass = `rounded-full px-2.5 py-1 uppercase transition ${active ? 'bg-brand-mint-surface text-brand-primary font-semibold' : 'text-text-muted hover:text-text-primary'}`;
   return (
     <button type="button" aria-pressed={active} className={buttonClass} onClick={() => onClick(locale)}>
       {locale}
@@ -34,7 +34,7 @@ export default function LocaleSwitch() {
     <div
       role="group"
       aria-label="Language switch"
-      className="inline-flex items-center rounded-chip border border-border-subtle bg-bg-surface px-1 py-0.5 text-xs font-medium"
+      className="inline-flex items-center rounded-full border border-border-subtle bg-bg-surface px-1 py-0.5 text-xs font-medium"
     >
       {routing.locales.map((current) => (
         <SwitchButton key={current} locale={current} active={current === locale} onClick={handleChange} />

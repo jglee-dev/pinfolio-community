@@ -5,6 +5,7 @@ import { getTranslations } from 'next-intl/server';
 import { type Locale, routing } from '@/i18n/routing';
 import { LayoutProviders } from '@/components/providers/LayoutProviders';
 import Header from '@/components/ui/Header';
+import Footer from '@/components/ui/Footer';
 import '../globals.css';
 
 type LocaleLayoutProps = {
@@ -59,6 +60,7 @@ export default async function LocaleLayout({ children, params }: LocaleLayoutPro
         <LayoutProviders>
           <Header />
           {children}
+          <Footer />
         </LayoutProviders>
       </body>
     </html>

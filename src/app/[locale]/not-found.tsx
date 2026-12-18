@@ -14,7 +14,7 @@ export default async function LocaleNotFound() {
   const t = await getTranslations('NotFound');
 
   return (
-    <section className="relative flex min-h-[calc(100dvh-8rem)] w-full flex-col items-center justify-center overflow-hidden bg-bg-canvas px-4 py-10 sm:px-6 sm:py-16">
+    <section className="relative flex flex-1 w-full flex-col items-center justify-center overflow-hidden bg-bg-canvas px-4 py-10 sm:px-6 sm:py-16">
       {/* Subtle background grid / contour feel */}
       <div
         aria-hidden="true"

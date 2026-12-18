@@ -1,3 +1,4 @@
+import { buttonClass } from '@/components/ui/Button';
 import { Link } from '@/i18n/navigation';
 import { getTranslations } from 'next-intl/server';
 
@@ -10,10 +11,7 @@ export default async function SocialCallout() {
         <h2 className="text-sm font-bold text-text-primary sm:text-base">{t('socialNote.title')}</h2>
         <p className="mt-1 text-xs text-text-muted sm:text-sm">{t('socialNote.description')}</p>
       </div>
-      <Link
-        href="/login"
-        className="inline-flex h-10 shrink-0 items-center justify-center rounded-button bg-brand-primary px-5 text-sm font-semibold text-text-inverse transition hover:bg-brand-primary-hover"
-      >
+      <Link href="/login" className={buttonClass('primary', 'shrink-0')}>
         {t('socialNote.cta')}
       </Link>
     </div>

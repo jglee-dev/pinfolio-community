@@ -2,12 +2,12 @@ import { getTranslations } from 'next-intl/server';
 import { MapPin, MessageSquareQuote, Route } from 'lucide-react';
 
 const FEATURES = [
-  { key: 'pin', Icon: MapPin, badgeClass: 'bg-accent-coral-soft text-accent-coral-text' },
+  { key: 'pin', Icon: MapPin, badgeClass: 'bg-accent-coral/20 text-text-primary' },
   { key: 'route', Icon: Route, badgeClass: 'bg-brand-mint-surface text-brand-primary' },
   {
     key: 'community',
     Icon: MessageSquareQuote,
-    badgeClass: 'bg-bg-surface-muted text-brand-secondary',
+    badgeClass: 'bg-brand-secondary/10 text-brand-secondary',
   },
 ];
 

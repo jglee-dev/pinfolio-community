@@ -4,8 +4,8 @@ import { SERVICE_NAME } from '@/const/common';
 
 const HIGHLIGHTS = [
   { key: 'pin', Icon: Compass, iconBg: 'bg-brand-mint-surface text-brand-primary' },
-  { key: 'route', Icon: Compass, iconBg: 'bg-accent-coral-soft text-accent-coral-text' },
-  { key: 'community', Icon: Compass, iconBg: 'bg-bg-surface-muted text-brand-secondary' },
+  { key: 'route', Icon: Compass, iconBg: 'bg-accent-coral/20 text-text-primary' },
+  { key: 'community', Icon: Compass, iconBg: 'bg-brand-secondary/10 text-brand-secondary' },
 ] as const;
 
 export default async function FeatureHighlightsSection() {

@@ -8,7 +8,7 @@ export default async function AppPreview() {
   return (
     <div className="relative mx-auto w-full max-w-sm pt-2 pb-8 sm:px-4">
       {/* Floating Top-Right Badge */}
-      <div className="mb-3 inline-flex items-center gap-1.5 rounded-chip border border-border-subtle bg-bg-surface px-3 py-1.5 text-xs font-semibold text-text-secondary shadow-floating sm:absolute sm:top-10 sm:-right-2 sm:z-20 sm:mb-0">
+      <div className="mb-3 inline-flex items-center gap-1.5 rounded-full border border-border-subtle bg-bg-surface px-3 py-1.5 text-xs font-semibold text-text-muted shadow-floating sm:absolute sm:top-10 sm:-right-2 sm:z-20 sm:mb-0">
         <Route className="h-3.5 w-3.5 text-brand-primary" aria-hidden="true" />
         <span>{t('mockup.routeBadge')}</span>
       </div>
@@ -18,7 +18,7 @@ export default async function AppPreview() {
         <div className="mx-auto mb-2 h-4 w-20 rounded-full bg-text-primary" aria-hidden="true" />
 
         {/* Stylized Map Screen */}
-        <div className="relative h-72 overflow-hidden rounded-2xl border border-border-subtle bg-bg-surface-muted">
+        <div className="relative h-72 overflow-hidden rounded-2xl border border-border-subtle bg-bg-canvas">
           <svg viewBox="0 0 260 280" fill="none" xmlns="http://www.w3.org/2000/svg" className="h-full w-full" aria-hidden="true">
             <rect width="260" height="280" fill="#e9f4f0" />
             <path d="M0 75H260M0 155H260M0 225H260M80 0V280M175 0V280" stroke="#d2e7e1" strokeWidth="1.2" />
@@ -31,7 +31,7 @@ export default async function AppPreview() {
       </div>
 
       {/* Floating Pin Added Pill */}
-      <div className="mt-3 inline-flex items-center gap-1 rounded-chip border border-border-subtle bg-bg-surface px-3 py-1.5 text-xs font-semibold text-brand-primary shadow-floating sm:absolute sm:bottom-28 sm:-left-2 sm:z-20 sm:mt-0">
+      <div className="mt-3 inline-flex items-center gap-1 rounded-full border border-border-subtle bg-bg-surface px-3 py-1.5 text-xs font-semibold text-brand-primary shadow-floating sm:absolute sm:bottom-28 sm:-left-2 sm:z-20 sm:mt-0">
         <MapPin className="h-3.5 w-3.5 text-accent-coral" aria-hidden="true" />
         <span>{t('mockup.pinAdded')}</span>
       </div>
