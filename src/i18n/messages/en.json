@@ -63,6 +63,56 @@
       }
     }
   },
+  "About": {
+    "pageTitle": "About",
+    "badge": "ABOUT PINFOLIO",
+    "titleLine1": "Pin on the map, finish as a route",
+    "titleLine2": "Your personal Pinfolio",
+    "descriptionLine1": "Pin every moment along the way and keep your travels in one place.",
+    "descriptionLine2": "A mobile travel community connecting real routes and pin data.",
+    "appStore": {
+      "eyebrow": "Download on the",
+      "label": "App Store"
+    },
+    "playStore": {
+      "eyebrow": "GET IT ON",
+      "label": "Google Play"
+    },
+    "stats": {
+      "pinsLabel": "Travel Pins",
+      "pinsValue": "1.2M+",
+      "coursesLabel": "Shared Routes",
+      "coursesValue": "42,000+",
+      "ratingLabel": "Rating",
+      "ratingValue": "4.9"
+    },
+    "mockup": {
+      "routeBadge": "Route Day 1",
+      "pinAdded": "+ Pin Added",
+      "cardTitle": "Day 1: Kawaramachi & Arashiyama Route",
+      "tags": ["Nature", "Cafe Tour"],
+      "stops": "Kawaramachi · Arashiyama · Katsura"
+    },
+    "features": {
+      "pin": {
+        "title": "Map Pin Journaling",
+        "description": "Pin photos and notes at every stop to build your personal travel map."
+      },
+      "route": {
+        "title": "Day-by-Day Route Planning",
+        "description": "Connect pins into daily itineraries and check travel flow at a glance."
+      },
+      "community": {
+        "title": "Traveler Community Feed",
+        "description": "Explore real routes from other travelers and save pins to your trip."
+      }
+    },
+    "socialNote": {
+      "title": "Start on the web, unlock social menus after signing in",
+      "description": "Browse app details as a guest, then sign in to access feeds, saved routes, and social travel features.",
+      "cta": "Sign In"
+    }
+  },
   "Feed": {
     "title": "Travel Feed",
     "subtitle": "Explore pins and itineraries shared by travelers"

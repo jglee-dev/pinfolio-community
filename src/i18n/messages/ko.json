@@ -63,6 +63,56 @@
       }
     }
   },
+  "About": {
+    "pageTitle": "앱 소개",
+    "badge": "ABOUT PINFOLIO",
+    "titleLine1": "지도로 기록하고, 코스로 완성하는",
+    "titleLine2": "나만의 여행 핀폴리오",
+    "descriptionLine1": "발길 닿는 모든 순간을 핀으로 꽂아 한눈에 모아보세요.",
+    "descriptionLine2": "여행자의 생생한 루트와 핀 데이터를 연결하는 모바일 여행 커뮤니티입니다.",
+    "appStore": {
+      "eyebrow": "Download on the",
+      "label": "App Store"
+    },
+    "playStore": {
+      "eyebrow": "GET IT ON",
+      "label": "Google Play"
+    },
+    "stats": {
+      "pinsLabel": "누적 여행 핀",
+      "pinsValue": "1.2M+",
+      "coursesLabel": "공유된 코스",
+      "coursesValue": "42,000+",
+      "ratingLabel": "평점",
+      "ratingValue": "4.9"
+    },
+    "mockup": {
+      "routeBadge": "Route Day 1",
+      "pinAdded": "+ Pin Added",
+      "cardTitle": "Day 1: 교토 가와라마치 & 아라시야마 코스",
+      "tags": ["자연", "카페투어"],
+      "stops": "가와라마치 · 아라시야마 · 가츠라"
+    },
+    "features": {
+      "pin": {
+        "title": "지도로 남기는 핀 기록",
+        "description": "방문한 장소마다 사진과 메모를 핀으로 꽂아 나만의 여행 지도를 만듭니다."
+      },
+      "route": {
+        "title": "일자별 최적 코스 설계",
+        "description": "핀을 연결해 일자별 최적 루트를 만들고 이동 시간과 거리를 확인하세요."
+      },
+      "community": {
+        "title": "여행자 커뮤니티 피드",
+        "description": "다른 여행자의 실제 코스를 탐색하고 내 여행에 핀을 가져오세요."
+      }
+    },
+    "socialNote": {
+      "title": "웹에서는 먼저 둘러보고, 로그인 후 소셜 기능으로 이어집니다",
+      "description": "비로그인 상태에서는 서비스와 앱 안내를 확인하고, 로그인하면 피드 탐색·코스 저장·소셜 기록 메뉴를 사용할 수 있습니다.",
+      "cta": "로그인하러 가기"
+    }
+  },
   "Feed": {
     "title": "여행 피드",
     "subtitle": "다른 여행자의 핀과 코스를 둘러보세요"
