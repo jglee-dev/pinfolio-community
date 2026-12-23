@@ -4,6 +4,7 @@ import AppleIcon from '@/components/icons/Apple';
 import GoogleIcon from '@/components/icons/Google';
 import KakaoIcon from '@/components/icons/Kakao';
 import NaverIcon from '@/components/icons/Naver';
+import { useLoginMutation } from '@/features/auth/hooks/use-auth';
 import { Link, useRouter } from '@/i18n/navigation';
 import { useTranslations } from 'next-intl';
 import { useState } from 'react';
@@ -33,18 +34,51 @@ const AUTH_PROVIDERS: { type: Provider; Icon: () => React.ReactNode; className: 
   },
 ];
 
-export default function LoginCard() {
+function sanitizeRedirectPath(target?: string): string {
+  if (!target || !target.startsWith('/') || target.startsWith('//')) {
+    return '/feed';
+  }
+  return target;
+}
+
+type LoginCardProps = {
+  /** 로그인 완료 후 이동할 내부 경로 (오픈 리다이렉트 방지용 검증 포함) */
+  redirectTo?: string;
+};
+
+export default function LoginCard({ redirectTo }: LoginCardProps) {
   const t = useTranslations('Login');
   const router = useRouter();
+  const loginMutation = useLoginMutation();
 
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [rememberMe, setRememberMe] = useState(false);
+  const [errorMessage, setErrorMessage] = useState('');
 
   // TODO::provider type 지정
   const handleLogin = (provider: string) => {};
 
-  const handleSubmit = async (event: React.SubmitEvent<HTMLFormElement>) => {};
+  const handleSubmit = async (event: React.SubmitEvent<HTMLFormElement>) => {
+    event.preventDefault();
+
+    if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      setErrorMessage(t('errors.invalidEmail'));
+      return;
+    }
+    if (!password) {
+      setErrorMessage(t('errors.passwordRequired'));
+      return;
+    }
+
+    try {
+      await loginMutation.mutateAsync({ email, password, rememberMe });
+      router.replace(sanitizeRedirectPath(redirectTo));
+      router.refresh();
+    } catch {
+      setErrorMessage(t('errors.invalidCredentials'));
+    }
+  };
 
   return (
     <div className="space-y-5">
@@ -59,7 +93,7 @@ export default function LoginCard() {
             type="email"
             autoComplete="email"
             value={email}
-            onChange={(e) => setEmail(e.target.value)}
+            onChange={(e) => setEmail(e.target.value.trim())}
             placeholder={t('form.emailPlaceholder')}
             disabled={false}
             className="mt-1.5 h-11 w-full rounded-input border border-border-subtle bg-bg-surface px-3.5 text-sm text-text-primary placeholder:text-text-muted focus:border-brand-primary focus:outline-none disabled:opacity-60"
@@ -105,14 +139,14 @@ export default function LoginCard() {
           </div>
         </div>
 
-        {/* {errorMessage && (
+        {errorMessage && (
           <p
             role="alert"
             className="rounded-lg border border-accent-coral/30 bg-accent-coral-soft px-3.5 py-2.5 text-xs font-medium text-accent-coral-text"
           >
             {errorMessage}
           </p>
-        )} */}
+        )}
 
         <button
           type="submit"
