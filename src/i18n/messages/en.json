@@ -63,6 +63,45 @@
       }
     }
   },
+  "Login": {
+    "pageTitle": "Sign In",
+    "badge": "PINFOLIO ACCOUNT",
+    "title": "Sign in to Pinfolio",
+    "description": "Save travel routes and explore feeds and pins from fellow travelers.",
+    "form": {
+      "emailLabel": "Email",
+      "emailPlaceholder": "name@example.com",
+      "passwordLabel": "Password",
+      "passwordPlaceholder": "Enter your password",
+      "rememberMe": "Keep me signed in",
+      "findId": "Find ID",
+      "findPassword": "Forgot password",
+      "signIn": "Sign in with email",
+      "signingIn": "Signing in..."
+    },
+    "divider": "or continue with social accounts",
+    "providers": {
+      "google": "Continue with Google",
+      "apple": "Continue with Apple",
+      "kakao": "Continue with Kakao",
+      "naver": "Continue with Naver"
+    },
+    "footer": {
+      "noAccount": "Don't have an account?",
+      "signUp": "Sign up",
+      "legalPrefix": "By continuing, you agree to our",
+      "terms": "Terms of Service",
+      "and": "and",
+      "privacy": "Privacy Policy",
+      "legalSuffix": "."
+    },
+    "errors": {
+      "invalidCredentials": "Invalid email or password.",
+      "invalidEmail": "Please enter a valid email address.",
+      "passwordRequired": "Please enter your password.",
+      "providerFailed": "Something went wrong with social sign-in. Please try again."
+    }
+  },
   "About": {
     "pageTitle": "About",
     "badge": "ABOUT PINFOLIO",
