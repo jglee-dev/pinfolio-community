@@ -14,6 +14,7 @@
     "feed": "피드",
     "explore": "탐색",
     "signIn": "로그인",
+    "signOut": "로그아웃",
     "openMenu": "메뉴 열기",
     "closeMenu": "메뉴 닫기"
   },
@@ -61,6 +62,47 @@
       "invalidEmail": "올바른 이메일 형식을 입력해 주세요.",
       "passwordRequired": "비밀번호를 입력해 주세요.",
       "providerFailed": "소셜 로그인 중 문제가 발생했습니다. 잠시 후 다시 시도해 주세요."
+    }
+  },
+  "Signup": {
+    "pageTitle": "회원가입",
+    "badge": "PINFOLIO ACCOUNT",
+    "title": "Pinfolio 계정 만들기",
+    "description": "여행 코스를 기록하고, 다른 여행자들의 피드와 핀을 둘러보세요.",
+    "form": {
+      "nicknameLabel": "닉네임",
+      "nicknamePlaceholder": "여행자 이름 (선택)",
+      "emailLabel": "이메일",
+      "emailPlaceholder": "name@example.com",
+      "passwordLabel": "비밀번호",
+      "passwordPlaceholder": "8자 이상 입력해 주세요",
+      "passwordConfirmLabel": "비밀번호 확인",
+      "passwordConfirmPlaceholder": "비밀번호를 한 번 더 입력해 주세요",
+      "agreeTermsPrefix": "",
+      "terms": "이용약관",
+      "and": "및",
+      "privacy": "개인정보처리방침",
+      "agreeTermsSuffix": "에 동의합니다. (필수)",
+      "signUp": "회원가입",
+      "signingUp": "가입 처리 중..."
+    },
+    "verification": {
+      "title": "인증 메일을 확인해 주세요",
+      "description": "입력하신 이메일로 인증 링크를 보냈습니다. 인증을 완료한 뒤 로그인해 주세요.",
+      "goToLogin": "로그인 페이지로 이동"
+    },
+    "footer": {
+      "hasAccount": "이미 계정이 있으신가요?",
+      "signIn": "로그인"
+    },
+    "errors": {
+      "invalidEmail": "올바른 이메일 형식을 입력해 주세요.",
+      "weakPassword": "비밀번호는 8자 이상으로 입력해 주세요.",
+      "passwordMismatch": "비밀번호가 서로 일치하지 않습니다.",
+      "termsRequired": "이용약관 및 개인정보처리방침에 동의해 주세요.",
+      "emailExists": "이미 가입된 이메일이거나 가입을 진행할 수 없습니다.",
+      "nicknameExists": "이미 사용 중인 닉네임입니다.",
+      "signupFailed": "회원가입 중 문제가 발생했습니다. 잠시 후 다시 시도해 주세요."
     }
   },
   "Landing": {

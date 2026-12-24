@@ -14,6 +14,7 @@
     "feed": "Feed",
     "explore": "Explore",
     "signIn": "Sign In",
+    "signOut": "Sign Out",
     "openMenu": "Open menu",
     "closeMenu": "Close menu"
   },
@@ -100,6 +101,47 @@
       "invalidEmail": "Please enter a valid email address.",
       "passwordRequired": "Please enter your password.",
       "providerFailed": "Something went wrong with social sign-in. Please try again."
+    }
+  },
+  "Signup": {
+    "pageTitle": "Sign Up",
+    "badge": "PINFOLIO ACCOUNT",
+    "title": "Create your Pinfolio account",
+    "description": "Save travel routes and explore feeds and pins from fellow travelers.",
+    "form": {
+      "nicknameLabel": "Nickname",
+      "nicknamePlaceholder": "Traveler name (optional)",
+      "emailLabel": "Email",
+      "emailPlaceholder": "name@example.com",
+      "passwordLabel": "Password",
+      "passwordPlaceholder": "At least 8 characters",
+      "passwordConfirmLabel": "Confirm password",
+      "passwordConfirmPlaceholder": "Re-enter your password",
+      "agreeTermsPrefix": "I agree to the ",
+      "terms": "Terms of Service",
+      "and": " and ",
+      "privacy": "Privacy Policy",
+      "agreeTermsSuffix": ". (Required)",
+      "signUp": "Sign up",
+      "signingUp": "Creating account..."
+    },
+    "verification": {
+      "title": "Check your inbox",
+      "description": "We sent a verification link to your email. Confirm it, then sign in.",
+      "goToLogin": "Go to Sign In"
+    },
+    "footer": {
+      "hasAccount": "Already have an account?",
+      "signIn": "Sign In"
+    },
+    "errors": {
+      "invalidEmail": "Please enter a valid email address.",
+      "weakPassword": "Password must be at least 8 characters.",
+      "passwordMismatch": "Passwords do not match.",
+      "termsRequired": "Please agree to the Terms of Service and Privacy Policy.",
+      "emailExists": "This email may already be registered.",
+      "nicknameExists": "This nickname is already taken.",
+      "signupFailed": "Something went wrong during sign-up. Please try again."
     }
   },
   "About": {

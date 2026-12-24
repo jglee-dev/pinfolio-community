@@ -1,17 +1,21 @@
 'use client';
 
 import { useState } from 'react';
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 import { Menu, X } from 'lucide-react';
 import { Link, usePathname } from '@/i18n/navigation';
 import { SERVICE_NAME } from '@/const/common';
-import { buttonClass } from './Button';
+import { Button, buttonClass } from './Button';
 import LocaleSwitch from './LocaleSwitch';
 
 const NAV_ITEMS = [{ key: 'about', href: '/about' }] as const;
 
-export default function Header() {
+type HeaderProps = {
+  member: { nickname: string | null } | null;
+};
+export default function Header({ member }: HeaderProps) {
   const t = useTranslations('Header');
+  const locale = useLocale();
   const pathname = usePathname();
   const [mobileOpen, setMobileOpen] = useState(false);
 
@@ -46,9 +50,16 @@ export default function Header() {
         <div className="flex items-center gap-2.5 sm:gap-3">
           <LocaleSwitch />
 
-          <Link href="/login" className={buttonClass('secondary', 'max-sm:hidden')}>
-            {t('signIn')}
-          </Link>
+          {member ? (
+            <form action={`/api/auth/logout?locale=${locale}`} method="post" className="flex items-center gap-3 max-sm:hidden">
+              {member.nickname && <span className="max-w-32 truncate text-sm font-semibold text-text-primary">{member.nickname}</span>}
+              <Button type="submit">{t('signOut')}</Button>
+            </form>
+          ) : (
+            <Link href="/login" className={buttonClass('secondary', 'max-sm:hidden')}>
+              {t('signIn')}
+            </Link>
+          )}
 
           <button
             type="button"
@@ -75,9 +86,18 @@ export default function Header() {
                 {t(key)}
               </Link>
             ))}
-            <Link href="/login" className={buttonClass('primary', 'mt-1 w-full')} onClick={() => setMobileOpen(false)}>
-              {t('signIn')}
-            </Link>
+            {member ? (
+              <form action={`/api/auth/logout?locale=${locale}`} method="post" className="mt-1 space-y-3">
+                {member.nickname && <p className="truncate px-2 text-sm font-semibold text-text-primary">{member.nickname}</p>}
+                <Button type="submit" className="w-full">
+                  {t('signOut')}
+                </Button>
+              </form>
+            ) : (
+              <Link href="/login" className={buttonClass('primary', 'mt-1 w-full')} onClick={() => setMobileOpen(false)}>
+                {t('signIn')}
+              </Link>
+            )}
           </nav>
         </div>
       )}

@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation';
 import { hasLocale } from 'next-intl';
 import { getTranslations } from 'next-intl/server';
 import { type Locale, routing } from '@/i18n/routing';
+import { getCurrentMember } from '@/lib/supabase/server';
 import { LayoutProviders } from '@/components/providers/LayoutProviders';
 import Header from '@/components/ui/Header';
 import Footer from '@/components/ui/Footer';
@@ -54,11 +55,13 @@ export default async function LocaleLayout({ children, params }: LocaleLayoutPro
 
   if (!hasLocale(routing.locales, locale)) notFound();
 
+  const member = await getCurrentMember();
+
   return (
     <html lang={locale} className="h-full antialiased">
       <body className="min-h-full flex flex-col bg-bg-canvas text-text-primary">
         <LayoutProviders>
-          <Header />
+          <Header member={member} />
           {children}
           <Footer />
         </LayoutProviders>
