@@ -21,7 +21,6 @@
   "Footer": {
     "copyright": "© Pinfolio. All rights reserved.",
     "about": "About",
-    "feed": "피드",
     "terms": "이용약관",
     "privacy": "개인정보처리방침"
   },
@@ -29,28 +28,11 @@
     "pageTitle": "로그인",
     "badge": "PINFOLIO ACCOUNT",
     "title": "Pinfolio에 로그인",
-    "description": "여행 코스를 저장하고, 다른 여행자들의 피드와 핀을 둘러보세요.",
-    "form": {
-      "emailLabel": "이메일",
-      "emailPlaceholder": "name@example.com",
-      "passwordLabel": "비밀번호",
-      "passwordPlaceholder": "비밀번호를 입력하세요",
-      "rememberMe": "로그인 상태 유지",
-      "findId": "아이디 찾기",
-      "findPassword": "비밀번호 찾기",
-      "signIn": "이메일로 로그인",
-      "signingIn": "로그인 중..."
-    },
-    "divider": "또는 소셜 계정으로 계속하기",
+    "description": "Pinfolio 앱과 같은 Google 계정으로 로그인하세요.",
     "providers": {
-      "google": "Google로 계속하기",
-      "apple": "Apple로 계속하기",
-      "kakao": "카카오로 계속하기",
-      "naver": "네이버로 계속하기"
+      "google": "Google로 계속하기"
     },
     "footer": {
-      "noAccount": "아직 계정이 없으신가요?",
-      "signUp": "회원가입",
       "legalPrefix": "계속 진행하면",
       "terms": "이용약관",
       "and": "및",
@@ -58,51 +40,7 @@
       "legalSuffix": "에 동의하게 됩니다."
     },
     "errors": {
-      "invalidCredentials": "이메일 또는 비밀번호가 올바르지 않습니다.",
-      "invalidEmail": "올바른 이메일 형식을 입력해 주세요.",
-      "passwordRequired": "비밀번호를 입력해 주세요.",
       "providerFailed": "소셜 로그인 중 문제가 발생했습니다. 잠시 후 다시 시도해 주세요."
-    }
-  },
-  "Signup": {
-    "pageTitle": "회원가입",
-    "badge": "PINFOLIO ACCOUNT",
-    "title": "Pinfolio 계정 만들기",
-    "description": "여행 코스를 기록하고, 다른 여행자들의 피드와 핀을 둘러보세요.",
-    "form": {
-      "nicknameLabel": "닉네임",
-      "nicknamePlaceholder": "여행자 이름 (선택)",
-      "emailLabel": "이메일",
-      "emailPlaceholder": "name@example.com",
-      "passwordLabel": "비밀번호",
-      "passwordPlaceholder": "8자 이상 입력해 주세요",
-      "passwordConfirmLabel": "비밀번호 확인",
-      "passwordConfirmPlaceholder": "비밀번호를 한 번 더 입력해 주세요",
-      "agreeTermsPrefix": "",
-      "terms": "이용약관",
-      "and": "및",
-      "privacy": "개인정보처리방침",
-      "agreeTermsSuffix": "에 동의합니다. (필수)",
-      "signUp": "회원가입",
-      "signingUp": "가입 처리 중..."
-    },
-    "verification": {
-      "title": "인증 메일을 확인해 주세요",
-      "description": "입력하신 이메일로 인증 링크를 보냈습니다. 인증을 완료한 뒤 로그인해 주세요.",
-      "goToLogin": "로그인 페이지로 이동"
-    },
-    "footer": {
-      "hasAccount": "이미 계정이 있으신가요?",
-      "signIn": "로그인"
-    },
-    "errors": {
-      "invalidEmail": "올바른 이메일 형식을 입력해 주세요.",
-      "weakPassword": "비밀번호는 8자 이상으로 입력해 주세요.",
-      "passwordMismatch": "비밀번호가 서로 일치하지 않습니다.",
-      "termsRequired": "이용약관 및 개인정보처리방침에 동의해 주세요.",
-      "emailExists": "이미 가입된 이메일이거나 가입을 진행할 수 없습니다.",
-      "nicknameExists": "이미 사용 중인 닉네임입니다.",
-      "signupFailed": "회원가입 중 문제가 발생했습니다. 잠시 후 다시 시도해 주세요."
     }
   },
   "Landing": {
@@ -111,21 +49,15 @@
     "heroTitleLine2": "여행을 한 권의 포트폴리오로",
     "heroDescriptionLine1": "지도를 그리듯 핀을 꽂아 기록하는 여행 코스.",
     "heroDescriptionLine2": "다른 여행자들의 생생한 일정과 팁을 한눈에 둘러보세요.",
-    "primaryCta": "앱 소개 및 다운로드",
+    "primaryCta": "앱 소개 보기",
     "secondaryCta": "로그인하고 시작하기",
-    "stats": {
-      "pins": "누적 핀 128k+",
-      "courses": "공유된 코스 45k+",
-      "travelers": "여행자 82k+"
-    },
     "preview": {
       "tripTitle": "경주 가을 한 바퀴 · 2박 3일",
       "day1": "Day 1: 첨성대",
       "day2": "Day 2: 대릉원",
       "day3": "Day 3: 불국사",
       "floatingCourseTitle": "제주 서부 감성 카페 & 오름 코스",
-      "floatingCourseMeta": "5 points · 4.9",
-      "trendingBadge": "이번 주 인기 코스 Top 10"
+      "floatingCourseMeta": "장소 5곳"
     },
     "highlightsTitle": "Pinfolio가 만드는 여행 기록 방식",
     "highlightsSubtitle": "모바일에서 기록하고, 커뮤니티와 함께 완성하는 여행 여정",
@@ -139,8 +71,8 @@
         "description": "흩어진 장소를 일자별 코스로 엮어 한눈에 돌아보는 나만의 여행 포트폴리오를 만듭니다."
       },
       "community": {
-        "title": "로그인 후 소셜 확장",
-        "description": "로그인하면 다른 여행자의 코스를 둘러보고, 저장하고, 나만의 소셜 기록을 이어갈 수 있습니다."
+        "title": "함께 나누는 여행 기록",
+        "description": "다른 여행자의 여행기를 로그인 없이 둘러볼 수 있는 공간을 준비하고 있습니다."
       }
     }
   },
@@ -159,14 +91,6 @@
       "eyebrow": "GET IT ON",
       "label": "Google Play"
     },
-    "stats": {
-      "pinsLabel": "누적 여행 핀",
-      "pinsValue": "1.2M+",
-      "coursesLabel": "공유된 코스",
-      "coursesValue": "42,000+",
-      "ratingLabel": "평점",
-      "ratingValue": "4.9"
-    },
     "mockup": {
       "routeBadge": "Route Day 1",
       "pinAdded": "+ Pin Added",
@@ -180,36 +104,45 @@
         "description": "방문한 장소마다 사진과 메모를 핀으로 꽂아 나만의 여행 지도를 만듭니다."
       },
       "route": {
-        "title": "일자별 최적 코스 설계",
-        "description": "핀을 연결해 일자별 최적 루트를 만들고 이동 시간과 거리를 확인하세요."
+        "title": "일자별 코스 정리",
+        "description": "핀을 일자별로 묶어 여행 동선을 한눈에 돌아보세요."
       },
       "community": {
-        "title": "여행자 커뮤니티 피드",
-        "description": "다른 여행자의 실제 코스를 탐색하고 내 여행에 핀을 가져오세요."
+        "title": "여행자 커뮤니티",
+        "description": "다른 여행자의 여행기를 로그인 없이 둘러볼 수 있는 공간을 준비하고 있습니다."
       }
     },
     "socialNote": {
-      "title": "웹에서는 먼저 둘러보고, 로그인 후 소셜 기능으로 이어집니다",
-      "description": "비로그인 상태에서는 서비스와 앱 안내를 확인하고, 로그인하면 피드 탐색·코스 저장·소셜 기록 메뉴를 사용할 수 있습니다.",
+      "title": "여행기를 함께 나누는 공간을 준비하고 있어요",
+      "description": "공개 여행기는 로그인 없이 볼 수 있게 할 예정입니다. 계정은 Pinfolio 앱과 함께 사용합니다.",
       "cta": "로그인하러 가기"
-    }
-  },
-  "Feed": {
-    "title": "여행 피드",
-    "subtitle": "다른 여행자의 핀과 코스를 둘러보세요"
+    },
+    "comingSoon": "iOS·Android 앱 출시를 준비하고 있습니다."
   },
   "NotFound": {
     "badge": "404 ERROR",
     "title": "길을 잃으셨나요?",
     "subtitle": "Page Not Found",
     "descriptionLine1": "찾으시는 여행 기록이나 페이지가 존재하지 않거나 이동되었습니다.",
-    "descriptionLine2": "다른 여행자의 핀과 코스를 둘러보며 새로운 여정을 찾아보세요.",
-    "backToFeed": "여행 피드로 돌아가기",
-    "goHome": "홈으로 이동",
-    "tags": {
-      "recommended": "추천 여행지",
-      "popular": "인기 핀 코스",
-      "realtime": "실시간 피드"
-    }
+    "descriptionLine2": "주소를 다시 확인하거나 홈에서 다시 시작해 보세요.",
+    "goHome": "홈으로 이동"
+  },
+  "Terms": {
+    "title": "이용약관",
+    "sections": [
+      {
+        "heading": "준비 중입니다",
+        "body": "이용약관을 준비하고 있습니다. 확정되면 이 페이지에 게시합니다."
+      }
+    ]
+  },
+  "Privacy": {
+    "title": "개인정보처리방침",
+    "sections": [
+      {
+        "heading": "준비 중입니다",
+        "body": "개인정보처리방침을 준비하고 있습니다. 확정되면 이 페이지에 게시합니다."
+      }
+    ]
   }
 }

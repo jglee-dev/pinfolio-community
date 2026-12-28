@@ -39,13 +39,13 @@ export default async function HeroSection() {
             </Link>
           </div>
 
-          <div className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs font-medium text-text-muted">
+          {/* <div className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs font-medium text-text-muted">
             <span>{t('stats.pins')}</span>
             <span aria-hidden="true">·</span>
             <span>{t('stats.courses')}</span>
             <span aria-hidden="true">·</span>
             <span>{t('stats.travelers')}</span>
-          </div>
+          </div> */}
         </div>
 
         {/* Right Preview */}

@@ -1,5 +1,5 @@
 import { getTranslations } from 'next-intl/server';
-import { Flame, MapPin, Star } from 'lucide-react';
+import { MapPin } from 'lucide-react';
 import JourneyIllustration from '@/components/illustrations/Journey';
 
 export default async function HeroPreviewCard() {
@@ -51,17 +51,16 @@ export default async function HeroPreviewCard() {
             <p className="truncate text-xs font-bold text-text-primary">{t('preview.floatingCourseTitle')}</p>
             <p className="mt-0.5 flex items-center gap-1 text-[11px] text-text-muted">
               <span>{t('preview.floatingCourseMeta')}</span>
-              <Star className="h-3 w-3 fill-amber-400 text-amber-400" aria-hidden="true" />
             </p>
           </div>
         </div>
       </div>
 
       {/* Floating Trending Pill*/}
-      <div className="mt-3 inline-flex items-center gap-1.5 rounded-full border border-border-subtle bg-bg-surface px-3.5 py-2 text-xs font-semibold text-text-muted shadow-floating sm:absolute sm:right-2 sm:-bottom-1 sm:mt-0">
+      {/* <div className="mt-3 inline-flex items-center gap-1.5 rounded-full border border-border-subtle bg-bg-surface px-3.5 py-2 text-xs font-semibold text-text-muted shadow-floating sm:absolute sm:right-2 sm:-bottom-1 sm:mt-0">
         <Flame className="h-3.5 w-3.5 text-accent-coral" aria-hidden="true" />
         <span>{t('preview.trendingBadge')}</span>
-      </div>
+      </div> */}
     </div>
   );
 }

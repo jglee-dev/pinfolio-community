@@ -21,7 +21,6 @@
   "Footer": {
     "copyright": "© Pinfolio. All rights reserved.",
     "about": "About",
-    "feed": "Feed",
     "terms": "Terms",
     "privacy": "Privacy"
   },
@@ -31,21 +30,15 @@
     "heroTitleLine2": "turn trips into a portfolio",
     "heroDescriptionLine1": "Build travel itineraries by pinning moments directly on the map.",
     "heroDescriptionLine2": "Discover real schedules and tips shared by fellow travelers.",
-    "primaryCta": "Explore App & Stores",
+    "primaryCta": "About the App",
     "secondaryCta": "Sign In to Start",
-    "stats": {
-      "pins": "128k+ Pins",
-      "courses": "45k+ Shared Routes",
-      "travelers": "82k+ Travelers"
-    },
     "preview": {
       "tripTitle": "Autumn Loop in Gyeongju · 3D2N",
       "day1": "Day 1: Cheomseongdae",
       "day2": "Day 2: Daereungwon",
       "day3": "Day 3: Bulguksa",
       "floatingCourseTitle": "West Jeju Cafe & Oreum Route",
-      "floatingCourseMeta": "5 points · 4.9",
-      "trendingBadge": "Top 10 Routes This Week"
+      "floatingCourseMeta": "5 places"
     },
     "highlightsTitle": "How Pinfolio shapes your travel log",
     "highlightsSubtitle": "Capture on mobile, share and grow your travel story with the community",
@@ -59,8 +52,8 @@
         "description": "Organize spots into day-by-day routes that read like a clean travel portfolio."
       },
       "community": {
-        "title": "Social Features After Sign-In",
-        "description": "Sign in to browse routes, save favorites, and unlock social community menus."
+        "title": "Travel Stories, Shared",
+        "description": "We're building a place to browse other travelers' stories without signing in."
       }
     }
   },
@@ -68,28 +61,11 @@
     "pageTitle": "Sign In",
     "badge": "PINFOLIO ACCOUNT",
     "title": "Sign in to Pinfolio",
-    "description": "Save travel routes and explore feeds and pins from fellow travelers.",
-    "form": {
-      "emailLabel": "Email",
-      "emailPlaceholder": "name@example.com",
-      "passwordLabel": "Password",
-      "passwordPlaceholder": "Enter your password",
-      "rememberMe": "Keep me signed in",
-      "findId": "Find ID",
-      "findPassword": "Forgot password",
-      "signIn": "Sign in with email",
-      "signingIn": "Signing in..."
-    },
-    "divider": "or continue with social accounts",
+    "description": "Sign in with the same Google account you use in the Pinfolio app.",
     "providers": {
-      "google": "Continue with Google",
-      "apple": "Continue with Apple",
-      "kakao": "Continue with Kakao",
-      "naver": "Continue with Naver"
+      "google": "Continue with Google"
     },
     "footer": {
-      "noAccount": "Don't have an account?",
-      "signUp": "Sign up",
       "legalPrefix": "By continuing, you agree to our",
       "terms": "Terms of Service",
       "and": "and",
@@ -97,51 +73,7 @@
       "legalSuffix": "."
     },
     "errors": {
-      "invalidCredentials": "Invalid email or password.",
-      "invalidEmail": "Please enter a valid email address.",
-      "passwordRequired": "Please enter your password.",
       "providerFailed": "Something went wrong with social sign-in. Please try again."
-    }
-  },
-  "Signup": {
-    "pageTitle": "Sign Up",
-    "badge": "PINFOLIO ACCOUNT",
-    "title": "Create your Pinfolio account",
-    "description": "Save travel routes and explore feeds and pins from fellow travelers.",
-    "form": {
-      "nicknameLabel": "Nickname",
-      "nicknamePlaceholder": "Traveler name (optional)",
-      "emailLabel": "Email",
-      "emailPlaceholder": "name@example.com",
-      "passwordLabel": "Password",
-      "passwordPlaceholder": "At least 8 characters",
-      "passwordConfirmLabel": "Confirm password",
-      "passwordConfirmPlaceholder": "Re-enter your password",
-      "agreeTermsPrefix": "I agree to the ",
-      "terms": "Terms of Service",
-      "and": " and ",
-      "privacy": "Privacy Policy",
-      "agreeTermsSuffix": ". (Required)",
-      "signUp": "Sign up",
-      "signingUp": "Creating account..."
-    },
-    "verification": {
-      "title": "Check your inbox",
-      "description": "We sent a verification link to your email. Confirm it, then sign in.",
-      "goToLogin": "Go to Sign In"
-    },
-    "footer": {
-      "hasAccount": "Already have an account?",
-      "signIn": "Sign In"
-    },
-    "errors": {
-      "invalidEmail": "Please enter a valid email address.",
-      "weakPassword": "Password must be at least 8 characters.",
-      "passwordMismatch": "Passwords do not match.",
-      "termsRequired": "Please agree to the Terms of Service and Privacy Policy.",
-      "emailExists": "This email may already be registered.",
-      "nicknameExists": "This nickname is already taken.",
-      "signupFailed": "Something went wrong during sign-up. Please try again."
     }
   },
   "About": {
@@ -159,14 +91,6 @@
       "eyebrow": "GET IT ON",
       "label": "Google Play"
     },
-    "stats": {
-      "pinsLabel": "Travel Pins",
-      "pinsValue": "1.2M+",
-      "coursesLabel": "Shared Routes",
-      "coursesValue": "42,000+",
-      "ratingLabel": "Rating",
-      "ratingValue": "4.9"
-    },
     "mockup": {
       "routeBadge": "Route Day 1",
       "pinAdded": "+ Pin Added",
@@ -180,36 +104,45 @@
         "description": "Pin photos and notes at every stop to build your personal travel map."
       },
       "route": {
-        "title": "Day-by-Day Route Planning",
-        "description": "Connect pins into daily itineraries and check travel flow at a glance."
+        "title": "Day-by-Day Routes",
+        "description": "Group pins by day and look back on your whole trip at a glance."
       },
       "community": {
-        "title": "Traveler Community Feed",
-        "description": "Explore real routes from other travelers and save pins to your trip."
+        "title": "Traveler Community",
+        "description": "We're building a place to browse other travelers' stories without signing in."
       }
     },
     "socialNote": {
-      "title": "Start on the web, unlock social menus after signing in",
-      "description": "Browse app details as a guest, then sign in to access feeds, saved routes, and social travel features.",
+      "title": "We're building a place to share travel stories",
+      "description": "Public stories will be viewable without signing in. Your account works in both the Pinfolio app and the web.",
       "cta": "Sign In"
-    }
-  },
-  "Feed": {
-    "title": "Travel Feed",
-    "subtitle": "Explore pins and itineraries shared by travelers"
+    },
+    "comingSoon": "The iOS and Android apps are coming soon."
   },
   "NotFound": {
     "badge": "404 ERROR",
     "title": "Lost your way?",
     "subtitle": "Page Not Found",
     "descriptionLine1": "The trip record or page you are looking for doesn't exist or has moved.",
-    "descriptionLine2": "Explore other travelers' pins and routes to discover a new journey.",
-    "backToFeed": "Back to Travel Feed",
-    "goHome": "Go Home",
-    "tags": {
-      "recommended": "Recommended",
-      "popular": "Popular Routes",
-      "realtime": "Live Feed"
-    }
+    "descriptionLine2": "Check the address, or start again from the home page.",
+    "goHome": "Go Home"
+  },
+  "Terms": {
+    "title": "Terms of Service",
+    "sections": [
+      {
+        "heading": "Coming soon",
+        "body": "We are preparing our Terms of Service and will publish them on this page."
+      }
+    ]
+  },
+  "Privacy": {
+    "title": "Privacy Policy",
+    "sections": [
+      {
+        "heading": "Coming soon",
+        "body": "We are preparing our Privacy Policy and will publish it on this page."
+      }
+    ]
   }
 }

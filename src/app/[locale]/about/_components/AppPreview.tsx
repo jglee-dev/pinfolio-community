@@ -1,5 +1,5 @@
 import { getTranslations } from 'next-intl/server';
-import { MapPin, Route, Star } from 'lucide-react';
+import { MapPin, Route } from 'lucide-react';
 
 export default async function AppPreview() {
   const t = await getTranslations('About');
@@ -39,13 +39,13 @@ export default async function AppPreview() {
       {/* Bottom Floating Itinerary Card */}
       <div className="mt-3 rounded-panel border border-border-subtle bg-bg-surface p-3.5 shadow-floating sm:absolute sm:right-0 sm:-bottom-1 sm:z-20 sm:mt-0 sm:w-72">
         <p className="text-xs font-bold text-text-primary">{t('mockup.cardTitle')}</p>
-        <div className="mt-1.5 flex items-center gap-1 text-[11px] text-amber-500" aria-hidden="true">
+        {/* <div className="mt-1.5 flex items-center gap-1 text-[11px] text-amber-500" aria-hidden="true">
           <Star className="h-3 w-3 fill-current" />
           <Star className="h-3 w-3 fill-current" />
           <Star className="h-3 w-3 fill-current" />
           <Star className="h-3 w-3 fill-current" />
           <Star className="h-3 w-3 fill-current" />
-        </div>
+        </div> */}
         <div className="mt-2 flex flex-wrap gap-1.5">
           {tags.map((tag) => (
             <span key={tag} className="rounded-md bg-brand-mint-surface px-2 py-0.5 text-[10px] font-medium text-brand-primary">

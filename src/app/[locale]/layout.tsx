@@ -47,6 +47,9 @@ export async function generateMetadata({ params }: Pick<LocaleLayoutProps, 'para
       title: t('titleDefault'),
       description: t('description'),
     },
+    robots: {
+      index: false,
+    },
   };
 }
 
@@ -59,7 +62,7 @@ export default async function LocaleLayout({ children, params }: LocaleLayoutPro
 
   return (
     <html lang={locale} className="h-full antialiased">
-      <body className="min-h-full flex flex-col bg-bg-canvas text-text-primary">
+      <body className="min-h-full flex flex-col bg-bg-canvas text-text-primary break-keep">
         <LayoutProviders>
           <Header member={member} />
           {children}

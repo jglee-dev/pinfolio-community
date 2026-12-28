@@ -1,14 +1,13 @@
 import { getTranslations } from 'next-intl/server';
-import { Plus } from 'lucide-react';
 import { buttonClass } from '@/components/ui/Button';
 import { Link } from '@/i18n/navigation';
 import GlobePinIllustration from '@/components/illustrations/GlobePin';
 
-const QUICK_LINKS = [
-  { key: 'recommended', href: '/explore?tab=recommended' },
-  { key: 'popular', href: '/explore?tab=popular' },
-  { key: 'realtime', href: '/feed' },
-] as const;
+// const QUICK_LINKS = [
+//   { key: 'recommended', href: '/explore?tab=recommended' },
+//   { key: 'popular', href: '/explore?tab=popular' },
+//   { key: 'realtime', href: '/feed' },
+// ] as const;
 
 export default async function LocaleNotFound() {
   const t = await getTranslations('NotFound');
@@ -45,18 +44,14 @@ export default async function LocaleNotFound() {
 
         {/* Action Buttons */}
         <div className="mt-7 flex w-full flex-col gap-3 sm:w-auto sm:flex-row sm:justify-center">
-          <Link href="/feed" className={buttonClass('primary', 'w-full sm:w-auto')}>
-            <Plus className="h-4 w-4" aria-hidden="true" />
-            {t('backToFeed')}
-          </Link>
-          <Link href="/" className={buttonClass('secondary', 'w-full sm:w-auto')}>
+          <Link href="/" className={buttonClass('primary', 'w-full sm:w-auto')}>
             {t('goHome')}
           </Link>
         </div>
       </div>
 
       {/* Bottom Quick Navigation Chips */}
-      <nav aria-label="Quick links" className="relative z-10 mt-6 flex flex-wrap items-center justify-center gap-2">
+      {/* <nav aria-label="Quick links" className="relative z-10 mt-6 flex flex-wrap items-center justify-center gap-2">
         {QUICK_LINKS.map((item) => (
           <Link
             key={item.key}
@@ -66,7 +61,7 @@ export default async function LocaleNotFound() {
             {t(`tags.${item.key}`)}
           </Link>
         ))}
-      </nav>
+      </nav> */}
     </section>
   );
 }

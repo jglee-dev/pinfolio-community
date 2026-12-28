@@ -1,6 +1,4 @@
 import { getTranslations } from 'next-intl/server';
-import { Compass } from 'lucide-react';
-import StoreDownloadButtons from './StoreDownloadButtons';
 import AppPreview from './AppPreview';
 
 export default async function HeroSection() {
@@ -25,12 +23,13 @@ export default async function HeroSection() {
             {t('descriptionLine2')}
           </p>
 
-          <div className="mt-7">
+          {/* <div className="mt-7">
             <StoreDownloadButtons />
-          </div>
+          </div> */}
+          <p className="mt-7 text-sm font-semibold text-brand-primary">{t('comingSoon')}</p>
 
           {/* Metrics */}
-          <dl className="mt-7 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs text-text-muted sm:text-sm">
+          {/* <dl className="mt-7 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs text-text-muted sm:text-sm">
             <div className="flex items-baseline gap-1.5">
               <dt>{t('stats.pinsLabel')}</dt>
               <dd className="font-bold text-text-primary">{t('stats.pinsValue')}</dd>
@@ -46,7 +45,7 @@ export default async function HeroSection() {
                 {t('stats.ratingValue')}
               </dd>
             </div>
-          </dl>
+          </dl> */}
         </div>
 
         <div className="lg:col-span-5">
