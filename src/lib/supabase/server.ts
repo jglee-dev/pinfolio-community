@@ -1,5 +1,7 @@
 import { cookies } from 'next/headers';
 import { createServerClient } from '@supabase/ssr';
+import { isAuthRetryableFetchError } from '@supabase/supabase-js';
+import { log } from '@/lib/log/logger';
 import { SUPABASE_URL, SUPABASE_KEY } from './const';
 
 export async function createSupabaseServerClient() {
@@ -26,12 +28,13 @@ export async function getCurrentMember() {
   const supabase = await createSupabaseServerClient();
   const {
     data: { user },
+    error: userError,
   } = await supabase.auth.getUser();
+  if (isAuthRetryableFetchError(userError)) log('error', 'auth.user_fetch_failed', {}, userError);
   if (!user) return null;
 
   const { data: profile, error } = await supabase.from('profiles').select('nickname').eq('id', user.id).maybeSingle();
-  // TODO - logger 설정하여 치환
-  if (error) console.error('profiles 조회 실패', error);
+  if (error) log('error', 'profile.fetch_failed', { 'error.code': error.code, 'error.message': error.message });
 
   return { id: user.id, nickname: (profile?.nickname ?? null) as string | null };
 }

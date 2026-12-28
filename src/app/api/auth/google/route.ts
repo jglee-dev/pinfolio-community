@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server';
 import { toLocale } from '@/i18n/util';
 import { createSupabaseServerClient } from '@/lib/supabase/server';
+import { log } from '@/lib/log/logger';
 
 export async function GET(request: Request) {
   const { searchParams, origin } = new URL(request.url);
@@ -14,7 +15,8 @@ export async function GET(request: Request) {
       queryParams: { prompt: 'select_account' },
     },
   });
-  console.log(error);
+
+  if (error) log('error', 'auth.start_failed', { 'error.code': error.code }, error);
 
   return NextResponse.redirect(error ? `${origin}/${locale}/login?error=1` : data.url);
 }
