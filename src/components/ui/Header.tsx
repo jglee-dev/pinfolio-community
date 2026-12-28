@@ -52,7 +52,12 @@ export default function Header({ member }: HeaderProps) {
 
           {member ? (
             <form action={`/api/auth/logout?locale=${locale}`} method="post" className="flex items-center gap-3 max-sm:hidden">
-              {member.nickname && <span className="max-w-32 truncate text-sm font-semibold text-text-primary">{member.nickname}</span>}
+              <Link
+                href="/me/profile"
+                className="max-w-32 truncate text-sm font-semibold text-text-primary transition hover:text-brand-primary"
+              >
+                {member.nickname ?? t('setNickname')}
+              </Link>
               <Button type="submit">{t('signOut')}</Button>
             </form>
           ) : (
@@ -88,7 +93,13 @@ export default function Header({ member }: HeaderProps) {
             ))}
             {member ? (
               <form action={`/api/auth/logout?locale=${locale}`} method="post" className="mt-1 space-y-3">
-                {member.nickname && <p className="truncate px-2 text-sm font-semibold text-text-primary">{member.nickname}</p>}
+                <Link
+                  href="/me/profile"
+                  className="block truncate px-2 text-sm font-semibold text-text-primary"
+                  onClick={() => setMobileOpen(false)}
+                >
+                  {member.nickname ?? t('setNickname')}
+                </Link>
                 <Button type="submit" className="w-full">
                   {t('signOut')}
                 </Button>

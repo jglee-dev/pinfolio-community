@@ -1,8 +1,10 @@
 import { buttonClass } from '@/components/ui/Button';
 import { Link } from '@/i18n/navigation';
+import { getCurrentMember } from '@/lib/supabase/server';
 import { getTranslations } from 'next-intl/server';
 
 export default async function SocialCallout() {
+  const member = await getCurrentMember();
   const t = await getTranslations('About');
 
   return (
@@ -11,9 +13,11 @@ export default async function SocialCallout() {
         <h2 className="text-sm font-bold text-text-primary sm:text-base">{t('socialNote.title')}</h2>
         <p className="mt-1 text-xs text-text-muted sm:text-sm">{t('socialNote.description')}</p>
       </div>
-      <Link href="/login" className={buttonClass('primary', 'shrink-0')}>
-        {t('socialNote.cta')}
-      </Link>
+      {!member && (
+        <Link href="/login" className={buttonClass('primary', 'shrink-0')}>
+          {t('socialNote.cta')}
+        </Link>
+      )}
     </div>
   );
 }

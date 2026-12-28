@@ -16,7 +16,8 @@
     "signIn": "Sign In",
     "signOut": "Sign Out",
     "openMenu": "Open menu",
-    "closeMenu": "Close menu"
+    "closeMenu": "Close menu",
+    "setNickname": "Set nickname"
   },
   "Footer": {
     "copyright": "© Pinfolio. All rights reserved.",
@@ -144,5 +145,19 @@
         "body": "We are preparing our Privacy Policy and will publish it on this page."
       }
     ]
+  },
+  "Profile": {
+    "title": "Set Your Nickname",
+    "description": "This name is used in both the Pinfolio app and the web.",
+    "nicknameLabel": "Nickname",
+    "save": "Save",
+    "saving": "Saving...",
+    "status": {
+      "idle": "Use 1 to 30 characters.",
+      "saved": "Saved.",
+      "invalid": "Use 1 to 30 characters.",
+      "taken": "This nickname is already taken.",
+      "failed": "We couldn't save it. Please try again."
+    }
   }
 }

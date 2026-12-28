@@ -1,4 +1,5 @@
 import { cookies } from 'next/headers';
+import { cache } from 'react';
 import { createServerClient } from '@supabase/ssr';
 import { isAuthRetryableFetchError } from '@supabase/supabase-js';
 import { log } from '@/lib/log/logger';
@@ -24,7 +25,8 @@ export async function createSupabaseServerClient() {
 }
 
 // 로그인한 회원. 비로그인이면 null. 닉네임 미정 -> nickname은 null
-export async function getCurrentMember() {
+// 한 요청에서 여러번 불러도 조회는 한번만
+export const getCurrentMember = cache(async () => {
   const supabase = await createSupabaseServerClient();
   const {
     data: { user },
@@ -37,4 +39,4 @@ export async function getCurrentMember() {
   if (error) log('error', 'profile.fetch_failed', { 'error.code': error.code, 'error.message': error.message });
 
   return { id: user.id, nickname: (profile?.nickname ?? null) as string | null };
-}
+});

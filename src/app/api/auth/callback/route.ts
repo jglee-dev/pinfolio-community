@@ -10,10 +10,13 @@ export async function GET(request: Request) {
 
   if (code) {
     const supabase = await createSupabaseServerClient();
-    const { error } = await supabase.auth.exchangeCodeForSession(code);
+    const { data, error } = await supabase.auth.exchangeCodeForSession(code);
     if (!error) {
       log('info', 'auth.signed_in');
-      return NextResponse.redirect(`${origin}/${locale}`);
+      const { data: profile } = await supabase.from('profiles').select('nickname').eq('id', data.user.id).maybeSingle();
+      // 조회에 실패하면 로그인을 막지 않고 홈으로 보냄
+      const needsNickname = profile !== null && !profile.nickname;
+      return NextResponse.redirect(`${origin}/${locale}${needsNickname ? '/me/profile' : ''}`);
     }
     log('error', 'auth.callback_failed', { 'error.code': error.code }, error);
   } else {

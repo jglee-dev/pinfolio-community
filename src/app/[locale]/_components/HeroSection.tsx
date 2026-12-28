@@ -1,10 +1,12 @@
 import { getTranslations } from 'next-intl/server';
 import { MapPin, Plus } from 'lucide-react';
+import { getCurrentMember } from '@/lib/supabase/server';
 import { buttonClass } from '@/components/ui/Button';
 import { Link } from '@/i18n/navigation';
 import HeroPreviewCard from './HeroPreviewCard';
 
 export default async function HeroSection() {
+  const member = await getCurrentMember();
   const t = await getTranslations('Landing');
 
   return (
@@ -34,9 +36,11 @@ export default async function HeroSection() {
               {t('primaryCta')}
             </Link>
 
-            <Link href="/login" className={buttonClass('secondary')}>
-              {t('secondaryCta')}
-            </Link>
+            {!member && (
+              <Link href="/login" className={buttonClass('secondary')}>
+                {t('secondaryCta')}
+              </Link>
+            )}
           </div>
 
           {/* <div className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs font-medium text-text-muted">

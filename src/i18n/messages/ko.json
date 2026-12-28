@@ -16,7 +16,8 @@
     "signIn": "로그인",
     "signOut": "로그아웃",
     "openMenu": "메뉴 열기",
-    "closeMenu": "메뉴 닫기"
+    "closeMenu": "메뉴 닫기",
+    "setNickname": "닉네임 설정"
   },
   "Footer": {
     "copyright": "© Pinfolio. All rights reserved.",
@@ -144,5 +145,19 @@
         "body": "개인정보처리방침을 준비하고 있습니다. 확정되면 이 페이지에 게시합니다."
       }
     ]
+  },
+  "Profile": {
+    "title": "닉네임 설정",
+    "description": "Pinfolio 앱과 웹에서 함께 사용하는 이름입니다.",
+    "nicknameLabel": "닉네임",
+    "save": "저장하기",
+    "saving": "저장 중...",
+    "status": {
+      "idle": "1~30자로 입력해 주세요.",
+      "saved": "저장했습니다.",
+      "invalid": "1~30자로 입력해 주세요.",
+      "taken": "이미 사용 중인 닉네임입니다.",
+      "failed": "저장하지 못했습니다. 잠시 후 다시 시도해 주세요."
+    }
   }
 }
