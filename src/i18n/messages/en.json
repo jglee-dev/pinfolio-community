@@ -159,5 +159,14 @@
       "taken": "This nickname is already taken.",
       "failed": "We couldn't save it. Please try again."
     }
+  },
+  "Post": {
+    "day": "Day {day}",
+    "unknownAuthor": "Traveler"
+  },
+  "Error": {
+    "title": "We couldn't load this page",
+    "description": "Please try again in a moment.",
+    "retry": "Try Again"
   }
 }

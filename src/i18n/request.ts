@@ -7,6 +7,7 @@ export default getRequestConfig(async ({ locale }) => {
 
   return {
     locale: resolved,
+    timeZone: 'Asia/Seoul',
     messages: (await import(`./messages/${resolved}.json`)).default,
   };
 });
